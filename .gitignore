@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+datos_privados/
+resultados/
+*.dta
+*.xlsx
+*.xls
+*.csv
+*.shp
+*.dbf
+*.gpkg
+.ipynb_checkpoints/
